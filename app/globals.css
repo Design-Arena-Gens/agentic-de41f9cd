@@ -1,0 +1,73 @@
+:root {
+  --bg: #070b14;
+  --fg: #e7eefc;
+  --accent: #74a9ff;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: radial-gradient(1200px 800px at 50% 0%, #0b1324, var(--bg));
+  color: var(--fg);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+canvas { display: block; }
+
+.ui {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(5, 9, 18, 0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(116, 169, 255, 0.18);
+}
+
+.ui h1 {
+  font-size: 14px;
+  margin: 0;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.ui .row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.ui button, .ui label {
+  appearance: none;
+  border: 1px solid rgba(116, 169, 255, 0.3);
+  color: var(--fg);
+  background: rgba(12, 20, 36, 0.55);
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.ui button:hover, .ui label:hover {
+  border-color: rgba(116, 169, 255, 0.5);
+}
+
+.ui input[type="file"] {
+  display: none;
+}
+
+.credit {
+  position: fixed;
+  right: 16px;
+  bottom: 12px;
+  opacity: 0.7;
+  font-size: 12px;
+}
+
